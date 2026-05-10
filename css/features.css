@@ -7,8 +7,16 @@
   flex-basis: calc((100% - 72px) / 4);
 }
 
+.features-list-item-thumb {
+  padding: 24px 0;
+  border: 1px solid var(--light-slate);
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+}
+
 .features-list-item-header {
-  margin-bottom: 8px;
+  margin: 8px 0;
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
