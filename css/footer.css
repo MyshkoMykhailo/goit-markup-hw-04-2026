@@ -1,0 +1,18 @@
+.page-footer {
+  padding: 100px 0;
+  background-color: var(--navy-blue);
+}
+
+.footer-description {
+  color: var(--cloud);
+}
+
+.footer-logo {
+  display: block;
+  color: var(--cloud);
+  margin-bottom: 16px;
+}
+
+.footer-description {
+  max-width: 264px;
+}
