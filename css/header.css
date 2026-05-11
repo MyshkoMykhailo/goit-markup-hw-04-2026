@@ -44,16 +44,6 @@
   background: var(--ocean);
 }
 
-/*.header-logo {
-  font-family: var(--second-family);
-  text-transform: uppercase;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 1.33;
-  letter-spacing: 0.03em;
-  color: var(--navy-blue);
-}*/
-
 .header-nav-list-item-link {
   font-weight: 500;
   color: var(--navy-blue);
