@@ -8,11 +8,13 @@
 }
 
 .features-list-item-thumb {
-  padding: 24px 0;
+  height: 112px;
+  background: var(--cloud);
   border: 1px solid var(--light-slate);
   border-radius: 4px;
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .features-list-item-header {

@@ -40,7 +40,7 @@
 
 .team-list-member-socials {
   display: flex;
-  justify-content: space-between;
+  gap: 24px;
 }
 
 .team-list-member-socials-link {
@@ -57,4 +57,8 @@
 .team-list-member-socials-link:hover,
 .team-list-member-socials-link:focus {
   background: var(--ocean);
+}
+
+.team-list-member-socials-icon {
+  fill: var(--white);
 }
