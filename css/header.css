@@ -1,5 +1,9 @@
 .header {
   border-bottom: 1px solid var(--cornflower);
+  box-shadow:
+    0 1px 6px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 2px 1px 0 rgba(46, 47, 66, 0.08);
 }
 
 .container-header {
@@ -32,6 +36,15 @@
   position: relative;
 }
 
+.header-nav-list-item-link {
+  font-weight: 500;
+  color: var(--navy-blue);
+}
+
+.active {
+  color: var(--ocean);
+}
+
 .active::after {
   display: block;
   content: "";
@@ -42,11 +55,6 @@
   width: 100%;
   height: 4px;
   background: var(--ocean);
-}
-
-.header-nav-list-item-link {
-  font-weight: 500;
-  color: var(--navy-blue);
 }
 
 .header-nav-list-item-link,
