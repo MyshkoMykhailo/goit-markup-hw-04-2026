@@ -3,6 +3,14 @@
   background-color: var(--navy-blue);
 }
 
+.footer-container {
+  display: flex;
+}
+
+.footer-textual {
+  margin-right: 120px;
+}
+
 .footer-description {
   color: var(--cloud);
 }
@@ -15,4 +23,31 @@
 
 .footer-description {
   max-width: 264px;
+}
+
+.footer-socials-caption {
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.footer-socials-list {
+  display: flex;
+  width: 208px;
+  justify-content: space-between;
+}
+
+.footer-socials-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--iris);
+}
+
+.footer-socials-link:hover,
+.footer-socials-link:focus {
+  background-color: var(--green);
 }

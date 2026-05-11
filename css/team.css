@@ -33,6 +33,27 @@
   border-right: 1px solid var(--cornflower);
 }
 
-.team-list-member-header {
+.team-list-member-header,
+.team-list-member-description {
   margin-bottom: 8px;
+}
+
+.team-list-member-socials {
+  display: flex;
+  justify-content: space-between;
+}
+
+.team-list-member-socials-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--iris);
+}
+
+.team-list-member-socials-link:hover,
+.team-list-member-socials-link:focus {
+  background: var(--ocean);
 }
