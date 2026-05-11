@@ -52,3 +52,7 @@
 .footer-socials-link:focus {
   background-color: var(--green);
 }
+
+.footer-socials-icon {
+  fill: var(--cloud);
+}

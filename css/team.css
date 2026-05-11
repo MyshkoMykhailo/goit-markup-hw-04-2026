@@ -56,9 +56,9 @@
 
 .team-list-member-socials-link:hover,
 .team-list-member-socials-link:focus {
-  background: var(--ocean);
+  background-color: var(--ocean);
 }
 
 .team-list-member-socials-icon {
-  fill: var(--white);
+  fill: var(--cloud);
 }
